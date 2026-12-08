@@ -54,7 +54,7 @@ pip install markdocx
 <summary>Install from source (for development)</summary>
 
 ```bash
-git clone https://github.com/shynerri-source/markdocx.git
+git clone https://github.com/shynor-source/markdocx.git
 cd markdocx
 uv sync        # or: pip install -e .
 ```
